@@ -1,0 +1,171 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+
+h2 {
+  font-size: 18px;
+  margin: 40px auto 15px;
+  max-width: 800px;
+}
+
+/* BEGIN CHART STYLES */
+svg.svg_treemap {
+  overflow: hidden;
+  background-color: #f5f5f5;
+  border-radius: 5px;
+}
+
+svg.svg_treemap rect {
+  user-select: none;
+  cursor: pointer;
+  filter: drop-shadow(1px 1px 1px rgba(150, 150, 150, 0.8));
+}
+
+div.leaflet_map {
+  z-index: 0;
+  border-radius: 5px;
+  background-color: #f5f5f5;
+}
+
+.info {
+    color: #333;
+    padding: 6px 8px;
+    font: 14px Arial, Helvetica, sans-serif;
+    background: white;
+    background: rgba(255,255,255,0.7);
+    box-shadow: 1px 1px 1px #0000001a;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.info div {
+    margin: 0 0 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+g.treemap_group {
+  overflow:hidden;
+}
+
+text.treemap_title {
+  fill: #333;
+  font-size: 14px;
+  font-weight: bold;
+  user-select: none;
+}
+
+text.treemap_label {
+  fill: #333;
+  font-size: 12px;
+  user-select: none;
+}
+
+tspan.treemap_value {
+  font-size: 12px;
+  font-weight: normal;
+  user-select: none;
+}
+
+div.svg_and_map {
+  width: 80%;
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+div.map_source {
+  width: 80%;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+  margin-top: 25px;
+  font-size: 12px;
+  color: #333;
+}
+
+@media (max-width:1300px) {
+  div.svg_and_map {
+    width: 90%;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  div.map_source {
+    font-size: 12px;
+    margin-top: 20px;
+  }
+}
+.info label {
+    display: block;
+    margin: 0 0 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.info select {
+    font: 13px Arial, Helvetica, sans-serif;
+    max-width: 150px;
+}
+
+text.treemap_hint {
+  fill: #666;
+  font-size: 12px;
+  user-select: none;
+}
+
+g.treemap_group:focus {
+  outline: none;
+}
+
+g.treemap_group:focus-visible rect {
+  stroke: #000;
+  stroke-width: 3px;
+}
+
+div.map_column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+div.map_legend {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 14px;
+  font-size: 12px;
+  color: #333;
+}
+
+div.legend_title {
+  width: 100%;
+  font-weight: bold;
+  text-align: center;
+}
+
+span.legend_item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: default;
+}
+
+span.legend_item:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 2px;
+}
+
+span.legend_swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  border: 1px solid #888;
+}
+
+/* END CHART STYLES */

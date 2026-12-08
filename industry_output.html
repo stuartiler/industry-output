@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+  <head>
+    <title>Industry Output Visualization</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="industry_output.css">
+  </head>
+
+  <body>
+
+    <h2>National output by industry</h2>
+    <div class="svg_and_map industry_output">
+      <svg class="svg_treemap"></svg>
+    </div>
+
+    <h2>Each state's highest-producing industry</h2>
+    <div class="svg_and_map industry_output" data-map="first">
+      <div class="map_column">
+        <div class="leaflet_map"></div>
+        <div class="map_legend"></div>
+      </div>
+      <svg class="svg_treemap"></svg>
+    </div>
+
+    <h2>Each state's specialty (highest-producing industry other than finance, insurance, real estate, rental, and leasing)</h2>
+    <div class="svg_and_map industry_output" data-map="second">
+      <div class="map_column">
+        <div class="leaflet_map"></div>
+        <div class="map_legend"></div>
+      </div>
+      <svg class="svg_treemap"></svg>
+    </div>
+
+    <div class="map_source">State outlines from the
+      <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html">U.S. Census Bureau</a>.
+      Interactive map developed using <a href="https://leafletjs.com/">Leaflet</a>.</div>
+
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="industry_output.js"></script>
+  </body>
+
+</html>
